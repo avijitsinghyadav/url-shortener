@@ -21,7 +21,7 @@ public class UrlMapping {
     @Column(nullable = false)
     private String originalUrl;
 
-    @Column(nullable = false, unique = true, length = 20)
+    @Column(unique = true, length = 20)
     private String shortCode;
 
     @Column(nullable = false)

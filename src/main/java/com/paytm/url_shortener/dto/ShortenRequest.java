@@ -1,30 +1,17 @@
 package com.paytm.url_shortener.dto;
 
 import jakarta.validation.constraints.NotBlank;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class ShortenRequest {
 
-    @NotBlank(message = "URL cannot be empty")
+    @NotBlank(message = "URL is required")
     private String url;
 
     private String alias;
-
-    public ShortenRequest() {
-    }
-
-    public String getUrl() {
-        return url;
-    }
-
-    public void setUrl(String url) {
-        this.url = url;
-    }
-
-    public String getAlias() {
-        return alias;
-    }
-
-    public void setAlias(String alias) {
-        this.alias = alias;
-    }
 }

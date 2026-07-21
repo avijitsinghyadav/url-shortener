@@ -1,21 +1,13 @@
 package com.paytm.url_shortener.dto;
 
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class ShortenResponse {
 
     private String shortUrl;
-
-    public ShortenResponse() {
-    }
-
-    public ShortenResponse(String shortUrl) {
-        this.shortUrl = shortUrl;
-    }
-
-    public String getShortUrl() {
-        return shortUrl;
-    }
-
-    public void setShortUrl(String shortUrl) {
-        this.shortUrl = shortUrl;
-    }
 }
